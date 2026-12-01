@@ -1,12 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+
 <title>Tradevix</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -18,238 +22,358 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1505929421640431');
+fbq('init', '2694332684351584');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1505929421640431&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=2694332684351584&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-
+  
 <!-- AUTO TELEGRAM REDIRECT -->
 <script>
 setTimeout(function(){
 window.location.href="https://t.me/+GoUvj0iAJ3Y2NTcx";
-},7000);
+},8500);
 </script>
 
 <style>
-
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
 }
 
+:root{
+--gold:#ffd76a;
+--blue:#159cff;
+--white:#ffffff;
+--muted:#c4cad8;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
 body{
-font-family:'Oxanium',sans-serif;
-font-weight:700;
+font-family:'Sora',sans-serif;
 min-height:100vh;
-background:url('https://i.ibb.co/7x4vqZqd/image.jpg') center/cover no-repeat;
+min-height:100svh;
+background:#000000;
 display:flex;
 align-items:center;
 justify-content:center;
 position:relative;
-overflow:hidden;
+padding:28px 14px;
+overflow-x:hidden;
+color:var(--white);
 }
 
 body::before{
 content:"";
-position:absolute;
+position:fixed;
 inset:0;
-background:radial-gradient(circle at top, rgba(0,0,0,0.6), rgba(0,0,0,0.95));
-z-index:0;
+background:#000000;
+pointer-events:none;
+z-index:-1;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(25px);}
+to{opacity:1;transform:translateY(0);}
 }
 
 @keyframes float{
-0%{transform:translateY(0px);}
-50%{transform:translateY(-8px);}
-100%{transform:translateY(0px);}
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-7px);}
 }
+
+@keyframes glow{
+0%,100%{box-shadow:0 0 22px rgba(255,215,106,.15);}
+50%{box-shadow:0 0 35px rgba(255,215,106,.30);}
+}
+
+/* MAIN CARD */
 
 .card{
 position:relative;
-z-index:2;
-backdrop-filter:blur(18px);
-background:rgba(255,255,255,0.06);
-border:1px solid rgba(255,215,0,0.3);
-border-radius:26px;
-padding:45px 30px;
-max-width:420px;
-width:95%;
+z-index:1;
+width:100%;
+max-width:440px;
+padding:38px 28px 28px;
 text-align:center;
-color:#fff;
-box-shadow:0 30px 80px rgba(0,0,0,0.9);
-animation:fadeUp 1s ease;
+color:var(--white);
+background:#000000;
+border:1px solid rgba(255,215,106,.35);
+border-radius:28px;
+box-shadow:0 20px 60px rgba(0,0,0,.8);
+animation:fadeUp .85s ease both;
 }
 
-.logo{
-width:150px;
-height:150px;
-border-radius:50%;
-border:3px solid #FFD700;
-margin-bottom:20px;
-box-shadow:0 0 35px rgba(255,215,0,0.7);
-animation:float 3s ease-in-out infinite;
+.card::before{
+content:"";
+position:absolute;
+top:0;
+left:12%;
+width:76%;
+height:1px;
+background:linear-gradient(90deg,transparent,rgba(255,215,106,.8),transparent);
 }
+
+/* PROFILE IMAGE */
+
+.logo{
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:50%;
+border:3px solid var(--gold);
+padding:4px;
+background:#000000;
+box-shadow:0 0 0 7px rgba(255,215,106,.07),0 0 35px rgba(255,215,106,.20);
+margin-bottom:23px;
+animation:float 4s ease-in-out infinite;
+}
+
+/* HEADINGS */
 
 h1{
 font-size:25px;
-font-weight:800;
-color:#FFD700;
-margin-bottom:8px;
-letter-spacing:1px;
+font-weight:700;
+letter-spacing:1.1px;
+line-height:1.4;
+color:var(--gold);
+margin-bottom:11px;
 }
 
 h2{
-font-size:18px;
-font-weight:800;
-margin-bottom:15px;
+font-size:16px;
+font-weight:600;
+line-height:1.6;
+margin-bottom:12px;
+color:#ffffff;
 }
 
 .sub{
-font-size:14px;
-font-weight:700;
-opacity:0.9;
-margin-bottom:28px;
+font-family:'Poppins',sans-serif;
+font-size:15px;
+font-weight:600;
+letter-spacing:.4px;
+line-height:1.9;
+color:var(--muted);
+margin-bottom:27px;
 }
 
+/* TELEGRAM BUTTON */
+
 .btn{
-display:inline-block;
-padding:17px 45px;
-border-radius:18px;
-background:linear-gradient(135deg,#00c6ff,#005bbb);
-color:#fff;
-font-weight:800;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+width:100%;
+min-height:55px;
+padding:16px 18px;
+border-radius:50px;
+background:linear-gradient(110deg,#08b7ff,#0875f5 60%,#0754d8);
+border:1px solid rgba(255,255,255,.25);
+color:#ffffff;
+font-weight:600;
 text-decoration:none;
-font-size:15px;
-transition:0.4s ease;
-box-shadow:0 15px 40px rgba(0,176,255,0.6);
+font-size:16px;
+line-height:1.5;
+box-shadow:0 10px 30px rgba(0,126,255,.26),inset 0 1px 0 rgba(255,255,255,.25);
+transition:transform .25s ease,box-shadow .25s ease;
 position:relative;
 overflow:hidden;
 }
 
-.btn::before{
-content:"";
-position:absolute;
-top:0;
-left:-120%;
-width:120%;
-height:100%;
-background:linear-gradient(120deg,transparent,rgba(255,255,255,0.4),transparent);
-transition:0.6s;
-}
-
-.btn:hover::before{
-left:120%;
-}
-
 .btn:hover{
-transform:translateY(-5px);
-box-shadow:0 25px 60px rgba(0,176,255,1);
+transform:translateY(-3px);
+box-shadow:0 16px 38px rgba(0,126,255,.42);
 }
+
+.btn:active{
+transform:scale(.98);
+}
+
+/* COMMUNITY BADGE */
 
 .badge{
-margin:25px 0;
-background:linear-gradient(135deg,#ffffff,#f3f3f3);
-color:#d60000;
-font-weight:700;
-padding:7px 16px;
-border-radius:8px;
-display:inline-block;
-font-size:13px;
-box-shadow:0 5px 20px rgba(0,0,0,0.4);
+display:block;
+margin:23px 0;
+padding:12px 13px;
+border:1px solid rgba(255,215,106,.22);
+border-radius:30px;
+background:#080808;
+color:var(--gold);
+font-family:'Poppins',sans-serif;
+font-size:11px;
+font-weight:600;
+line-height:1.7;
+animation:glow 4s ease-in-out infinite;
 }
+
+/* FEATURES */
 
 .points{
 list-style:none;
-margin:20px 0;
-font-size:14px;
+margin:21px 0;
+padding:17px 15px;
+text-align:left;
+border-radius:15px;
+background:#080808;
+border:1px solid rgba(255,255,255,.10);
 font-family:'Poppins',sans-serif;
-font-weight:700;
+font-size:12px;
+font-weight:500;
+color:#e4eaf5;
 }
 
 .points li{
-margin:9px 0;
+display:flex;
+align-items:flex-start;
+gap:10px;
+margin:12px 0;
+line-height:1.7;
 }
 
-.ads-tag{
-margin-top:18px;
-font-size:13px;
-padding:8px 14px;
-border-radius:8px;
-background:rgba(255,255,255,0.08);
-border:1px solid rgba(255,255,255,0.2);
+.points li:first-child{margin-top:0;}
+.points li:last-child{margin-bottom:0;}
+
+/* DISCLAIMER */
+
+.risk{
 font-family:'Poppins',sans-serif;
-font-weight:700;
+font-size:10px;
+font-weight:400;
+line-height:1.8;
+color:#aeb8c9;
+margin-top:16px;
+}
+
+/* ADZONN ADS FOOTER */
+
+.ads-tag{
+margin-top:25px;
+padding-top:19px;
+border-top:1px solid rgba(255,255,255,.12);
+font-family:'Poppins',sans-serif;
+font-size:12px;
+color:#888;
 }
 
 .ads-tag a{
-color:#00c6ff;
-font-weight:800;
+color:#45b8ff;
+font-family:'Sora',sans-serif;
+font-weight:700;
 text-decoration:none;
 }
 
-.risk{
-font-size:12px;
-font-weight:700;
-opacity:0.75;
-margin-top:10px;
-}
-
-@keyframes fadeUp{
-from{
-opacity:0;
-transform:translateY(40px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
-}
+/* MOBILE RESPONSIVE */
 
 @media(max-width:480px){
-h1{font-size:19px;}
-h2{font-size:16px;}
-.btn{padding:15px 30px;}
+body{padding:20px 13px;}
+
+.card{
+padding:31px 20px 23px;
+border-radius:23px;
 }
 
+.logo{
+width:112px;
+height:112px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:21px;
+letter-spacing:.7px;
+}
+
+h2{font-size:14px;}
+
+.sub{
+font-size:11px;
+margin-bottom:23px;
+}
+
+.btn{
+min-height:55px;
+padding:14px 12px;
+font-size:12px;
+}
+
+.badge{
+font-size:10px;
+margin:20px 0;
+}
+
+.points{
+font-size:11px;
+padding:15px 12px;
+}
+
+.risk{font-size:9px;}
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{
+animation:none!important;
+transition:none!important;
+scroll-behavior:auto!important;
+}
+}
 </style>
 </head>
 
 <body>
 
-<div class="card">
+<main class="card">
 
-<img src="https://i.postimg.cc/CK3ZmH0Z/SANDEEP-TRADEVIX.jpg" class="logo">
+<img
+src="https://i.postimg.cc/CK3ZmH0Z/SANDEEP-TRADEVIX.jpg"
+class="logo"
+alt="Trade With Sanchit Profile"
+>
 
 <h1>Tradevix - Sandeep Rinwa</h1>
-<h2>🔥 DAILY MARKET UPDATES 🔥</h2>
 
-<p class="sub">
-NIFTY • BANKNIFTY • STOCK OPTIONS
-</p>
+<h2>🔥 Daily Free Market Updates🔥</h2>
 
-<a href="https://t.me/+GoUvj0iAJ3Y2NTcx" class="btn" onclick="fbq('track','Lead')">
+<p class="sub">Nifty • Sensex • Banknifty</p>
+
+<a href="https://t.me/+GoUvj0iAJ3Y2NTcx" class="btn telegram-link">
 🚀 Join Free Telegram Channel
 </a>
+
+<div class="badge">
+🇮🇳 India’s Trusted Stock Market Channel
+</div>
 
 <ul class="points">
 <li>✔ Proper Stop Loss & Targets</li>
 <li>✔ Daily Market Updates Free</li>
 <li>✔ F&O Views for Study Purpose Only</li>
 </ul>
-  
+
+<a href="https://t.me/+GoUvj0iAJ3Y2NTcx" class="btn telegram-link">
+🚀 Join Free Telegram Channel
+</a>
+
 <p class="risk">
-⚠️ Market Investments are subject to Market risks
+⚠️ Market Investments are subject to Market risks.
+Please do your own research before investing.
 </p>
 
-<div class="ads-tag">
-🔥 Powered by 
-<a href="https://telegram.me/+7QAPZMSQ-Y00N2Vl" target="_blank">Adzonn Ads</a>
-</div>
+<footer class="ads-tag">
+🔥 Managed by
+<a href="https://t.me/+qY7iHkPjrX5hMTl" target="_blank" rel="noopener noreferrer">Burner Ads</a>
+</footer>
 
-</div>
+</main>
 
 </body>
 </html>
